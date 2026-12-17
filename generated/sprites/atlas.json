@@ -1347,5 +1347,137 @@
       "x": 24,
       "y": 24
     }
+  },
+  "knight_idle": {
+    "file": "knight_idle.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 2,
+    "fps": 3,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_blue_idle": {
+    "file": "knight_blue_idle.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 2,
+    "fps": 3,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_walk": {
+    "file": "knight_walk.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_blue_walk": {
+    "file": "knight_blue_walk.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_attack": {
+    "file": "knight_attack.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 4,
+    "fps": 8,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_blue_attack": {
+    "file": "knight_blue_attack.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 4,
+    "fps": 8,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_hit": {
+    "file": "knight_hit.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 1,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_blue_hit": {
+    "file": "knight_blue_hit.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 1,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_death": {
+    "file": "knight_death.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 3,
+    "fps": 4,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "knight_blue_death": {
+    "file": "knight_blue_death.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 3,
+    "fps": 4,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "castle_torch": {
+    "file": "castle_torch.png",
+    "frameWidth": 7,
+    "frameHeight": 10,
+    "frames": 4,
+    "fps": 8,
+    "loop": true,
+    "anchor": {
+      "x": 3,
+      "y": 9
+    }
   }
 }
