@@ -781,14 +781,14 @@
   },
   "icons": {
     "file": "icons.png",
-    "frameWidth": 16,
-    "frameHeight": 16,
-    "frames": 28,
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "frames": 41,
     "fps": 1,
     "loop": false,
     "anchor": {
-      "x": 8,
-      "y": 8
+      "x": 16,
+      "y": 16
     },
     "names": [
       "sword",
@@ -818,7 +818,20 @@
       "dodge",
       "pause",
       "fullscreen",
-      "windowed"
+      "windowed",
+      "boots_heavy",
+      "boots_leather",
+      "boots_robe",
+      "armor_heavy",
+      "armor_leather",
+      "armor_robe",
+      "ring_red",
+      "ring_blue",
+      "ring_green",
+      "ring_yellow",
+      "helmet_heavy",
+      "helmet_leather",
+      "helmet_hat"
     ]
   },
   "font": {
@@ -1490,6 +1503,78 @@
     "anchor": {
       "x": 7,
       "y": 46
+    }
+  },
+  "gargoyle_idle": {
+    "file": "gargoyle_idle.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 12,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "gargoyle_slam": {
+    "file": "gargoyle_slam.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 16,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "gargoyle_roar": {
+    "file": "gargoyle_roar.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 13,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "gargoyle_shards": {
+    "file": "gargoyle_shards.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "frames": 10,
+    "fps": 16,
+    "loop": false,
+    "anchor": {
+      "x": 32,
+      "y": 73
+    }
+  },
+  "castle_beam": {
+    "file": "castle_beam.png",
+    "frameWidth": 16,
+    "frameHeight": 64,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 8,
+      "y": 0
+    }
+  },
+  "castle_pool": {
+    "file": "castle_pool.png",
+    "frameWidth": 32,
+    "frameHeight": 8,
+    "frames": 1,
+    "fps": 1,
+    "loop": false,
+    "anchor": {
+      "x": 16,
+      "y": 4
     }
   }
 }
