@@ -1290,13 +1290,13 @@
   },
   "fire_bolt": {
     "file": "fire_bolt.png",
-    "frameWidth": 44,
+    "frameWidth": 64,
     "frameHeight": 32,
-    "frames": 6,
+    "frames": 9,
     "fps": 24,
     "loop": true,
     "anchor": {
-      "x": 27,
+      "x": 46,
       "y": 16
     }
   },
@@ -1314,13 +1314,13 @@
   },
   "ice_bolt": {
     "file": "ice_bolt.png",
-    "frameWidth": 44,
+    "frameWidth": 64,
     "frameHeight": 32,
-    "frames": 6,
+    "frames": 7,
     "fps": 24,
     "loop": true,
     "anchor": {
-      "x": 27,
+      "x": 46,
       "y": 16
     }
   },
@@ -1478,6 +1478,18 @@
     "anchor": {
       "x": 3,
       "y": 9
+    }
+  },
+  "world_torch": {
+    "file": "world_torch.png",
+    "frameWidth": 15,
+    "frameHeight": 47,
+    "frames": 9,
+    "fps": 10,
+    "loop": true,
+    "anchor": {
+      "x": 7,
+      "y": 46
     }
   }
 }
