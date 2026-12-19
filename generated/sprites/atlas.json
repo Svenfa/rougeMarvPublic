@@ -1852,5 +1852,17 @@
       "x": 136,
       "y": 186
     }
+  },
+  "fx_stab": {
+    "file": "fx_stab.png",
+    "frameWidth": 96,
+    "frameHeight": 56,
+    "frames": 9,
+    "fps": 30,
+    "loop": false,
+    "anchor": {
+      "x": 6,
+      "y": 52
+    }
   }
 }
