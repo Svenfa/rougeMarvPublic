@@ -865,61 +865,61 @@
   },
   "skeleton_idle": {
     "file": "skeleton_idle.png",
-    "frameWidth": 112,
+    "frameWidth": 120,
     "frameHeight": 88,
     "frames": 2,
     "fps": 3,
     "loop": true,
     "anchor": {
-      "x": 56,
+      "x": 60,
       "y": 86
     }
   },
   "skeleton_walk": {
     "file": "skeleton_walk.png",
-    "frameWidth": 112,
+    "frameWidth": 120,
     "frameHeight": 88,
     "frames": 4,
     "fps": 8,
     "loop": true,
     "anchor": {
-      "x": 56,
+      "x": 60,
       "y": 86
     }
   },
   "skeleton_attack": {
     "file": "skeleton_attack.png",
-    "frameWidth": 112,
+    "frameWidth": 120,
     "frameHeight": 88,
     "frames": 4,
     "fps": 6,
     "loop": false,
     "anchor": {
-      "x": 56,
+      "x": 60,
       "y": 86
     }
   },
   "skeleton_hit": {
     "file": "skeleton_hit.png",
-    "frameWidth": 112,
+    "frameWidth": 120,
     "frameHeight": 88,
     "frames": 1,
     "fps": 10,
     "loop": false,
     "anchor": {
-      "x": 56,
+      "x": 60,
       "y": 86
     }
   },
   "skeleton_death": {
     "file": "skeleton_death.png",
-    "frameWidth": 112,
+    "frameWidth": 120,
     "frameHeight": 88,
     "frames": 3,
     "fps": 5,
     "loop": false,
     "anchor": {
-      "x": 56,
+      "x": 60,
       "y": 86
     }
   },
