@@ -663,8 +663,8 @@
     "file": "bear_attack.png",
     "frameWidth": 146,
     "frameHeight": 104,
-    "frames": 8,
-    "fps": 9,
+    "frames": 9,
+    "fps": 12,
     "loop": false,
     "anchor": {
       "x": 74,
@@ -676,7 +676,7 @@
     "frameWidth": 146,
     "frameHeight": 104,
     "frames": 1,
-    "fps": 9,
+    "fps": 12,
     "loop": false,
     "anchor": {
       "x": 74,
