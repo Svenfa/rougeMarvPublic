@@ -1828,5 +1828,29 @@
       "x": 40,
       "y": 53
     }
+  },
+  "gargoyle_hit": {
+    "file": "gargoyle_hit.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 4,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "gargoyle_death": {
+    "file": "gargoyle_death.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 12,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
   }
 }
