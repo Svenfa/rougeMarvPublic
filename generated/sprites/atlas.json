@@ -997,14 +997,14 @@
   },
   "tree_roots": {
     "file": "tree_roots.png",
-    "frameWidth": 64,
-    "frameHeight": 80,
-    "frames": 10,
+    "frameWidth": 72,
+    "frameHeight": 61,
+    "frames": 18,
     "fps": 16,
     "loop": false,
     "anchor": {
-      "x": 32,
-      "y": 73
+      "x": 36,
+      "y": 60
     }
   },
   "gargoyle_idle": {
@@ -1863,6 +1863,18 @@
     "anchor": {
       "x": 6,
       "y": 52
+    }
+  },
+  "tree_death": {
+    "file": "tree_death.png",
+    "frameWidth": 182,
+    "frameHeight": 166,
+    "frames": 34,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 91,
+      "y": 165
     }
   }
 }
