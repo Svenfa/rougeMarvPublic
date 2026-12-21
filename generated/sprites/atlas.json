@@ -1718,14 +1718,14 @@
   },
   "fx_cf_firering": {
     "file": "fx_cf_firering.png",
-    "frameWidth": 152,
-    "frameHeight": 26,
-    "frames": 11,
+    "frameWidth": 184,
+    "frameHeight": 72,
+    "frames": 12,
     "fps": 14,
     "loop": false,
     "anchor": {
-      "x": 76,
-      "y": 25
+      "x": 92,
+      "y": 71
     }
   },
   "fx_cf_chain": {
