@@ -97,26 +97,26 @@
   },
   "arrow": {
     "file": "arrow.png",
-    "frameWidth": 14,
-    "frameHeight": 5,
+    "frameWidth": 18,
+    "frameHeight": 7,
     "frames": 1,
     "fps": 1,
     "loop": false,
     "anchor": {
-      "x": 7,
-      "y": 2
+      "x": 9,
+      "y": 3
     }
   },
   "arrow_gold": {
     "file": "arrow_gold.png",
-    "frameWidth": 14,
-    "frameHeight": 5,
+    "frameWidth": 18,
+    "frameHeight": 7,
     "frames": 1,
     "fps": 1,
     "loop": false,
     "anchor": {
-      "x": 7,
-      "y": 2
+      "x": 9,
+      "y": 3
     }
   },
   "fx_arcane_slam": {
@@ -1587,7 +1587,7 @@
     "file": "icons.png",
     "frameWidth": 32,
     "frameHeight": 32,
-    "frames": 41,
+    "frames": 48,
     "fps": 1,
     "loop": false,
     "anchor": {
@@ -1635,7 +1635,14 @@
       "ring_yellow",
       "helmet_heavy",
       "helmet_leather",
-      "helmet_hat"
+      "helmet_hat",
+      "bow_kurz",
+      "bow_jagd",
+      "bow_lang",
+      "bow_elfen",
+      "helmet_waldlaeufer",
+      "armor_waldlaeufer",
+      "boots_waldlaeufer"
     ]
   },
   "font": {
