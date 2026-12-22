@@ -2157,5 +2157,17 @@
       "x": 28,
       "y": 48
     }
+  },
+  "fx_shuriken": {
+    "file": "fx_shuriken.png",
+    "frameWidth": 28,
+    "frameHeight": 28,
+    "frames": 8,
+    "fps": 30,
+    "loop": false,
+    "anchor": {
+      "x": 14,
+      "y": 36
+    }
   }
 }
