@@ -1,0 +1,701 @@
+{
+ "farmstead_stage_1": {
+  "anchor": 135,
+  "ground": 121,
+  "marks": []
+ },
+ "farmstead_stage_2": {
+  "anchor": 120,
+  "ground": 153,
+  "marks": [
+   {
+    "kind": "fenster",
+    "x": 64,
+    "y": -107
+   },
+   {
+    "kind": "fenster",
+    "x": 72,
+    "y": -53
+   }
+  ]
+ },
+ "farmstead_stage_3": {
+  "anchor": 107,
+  "ground": 247,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": 86,
+    "y": -202
+   },
+   {
+    "kind": "fenster",
+    "x": 70,
+    "y": -144
+   },
+   {
+    "kind": "fluegel",
+    "x": -43,
+    "y": -125
+   },
+   {
+    "kind": "fenster",
+    "x": 75,
+    "y": -39
+   },
+   {
+    "kind": "fenster",
+    "x": 29,
+    "y": -100
+   },
+   {
+    "kind": "fenster",
+    "x": 78,
+    "y": -100
+   }
+  ]
+ },
+ "market_stage_1": {
+  "anchor": 60,
+  "ground": 85,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 32,
+    "y": -40
+   }
+  ]
+ },
+ "market_stage_2": {
+  "anchor": 107,
+  "ground": 133,
+  "marks": [
+   {
+    "kind": "fenster",
+    "x": 10,
+    "y": -94
+   },
+   {
+    "kind": "fenster",
+    "x": 27,
+    "y": -43
+   }
+  ]
+ },
+ "market_stage_3": {
+  "anchor": 147,
+  "ground": 221,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": 96,
+    "y": -219
+   },
+   {
+    "kind": "fenster",
+    "x": 41,
+    "y": -152
+   },
+   {
+    "kind": "fenster",
+    "x": 95,
+    "y": -152
+   },
+   {
+    "kind": "fenster",
+    "x": -50,
+    "y": -105
+   },
+   {
+    "kind": "fenster",
+    "x": 24,
+    "y": -106
+   },
+   {
+    "kind": "fenster",
+    "x": 90,
+    "y": -106
+   }
+  ]
+ },
+ "tavern_stage_1": {
+  "anchor": 65,
+  "ground": 96,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 51,
+    "y": -51
+   }
+  ]
+ },
+ "tavern_stage_2": {
+  "anchor": 118,
+  "ground": 150,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": 35,
+    "y": -148
+   },
+   {
+    "kind": "fenster",
+    "x": -21,
+    "y": -87
+   },
+   {
+    "kind": "fenster",
+    "x": 33,
+    "y": -87
+   },
+   {
+    "kind": "licht",
+    "x": -3,
+    "y": -55
+   },
+   {
+    "kind": "fenster",
+    "x": -43,
+    "y": -41
+   },
+   {
+    "kind": "fenster",
+    "x": 34,
+    "y": -41
+   }
+  ]
+ },
+ "tavern_stage_3": {
+  "anchor": 124,
+  "ground": 222,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": -61,
+    "y": -221
+   },
+   {
+    "kind": "fenster",
+    "x": -33,
+    "y": -152
+   },
+   {
+    "kind": "fenster",
+    "x": 59,
+    "y": -37
+   },
+   {
+    "kind": "fenster",
+    "x": 59,
+    "y": -106
+   },
+   {
+    "kind": "fenster",
+    "x": -72,
+    "y": -43
+   },
+   {
+    "kind": "fenster",
+    "x": -19,
+    "y": -43
+   },
+   {
+    "kind": "fenster",
+    "x": -69,
+    "y": -106
+   },
+   {
+    "kind": "fenster",
+    "x": -19,
+    "y": -106
+   },
+   {
+    "kind": "licht",
+    "x": 13,
+    "y": -46
+   }
+  ]
+ },
+ "craftsman_stage_1": {
+  "anchor": 62,
+  "ground": 96,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 0,
+    "y": -48
+   }
+  ]
+ },
+ "craftsman_stage_2": {
+  "anchor": 95,
+  "ground": 143,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": -23,
+    "y": -55
+   },
+   {
+    "kind": "fenster",
+    "x": 21,
+    "y": -44
+   },
+   {
+    "kind": "licht",
+    "x": 74,
+    "y": -36
+   }
+  ]
+ },
+ "craftsman_stage_3": {
+  "anchor": 132,
+  "ground": 221,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": 80,
+    "y": -219
+   },
+   {
+    "kind": "fenster",
+    "x": 38,
+    "y": -152
+   },
+   {
+    "kind": "fenster",
+    "x": 93,
+    "y": -152
+   },
+   {
+    "kind": "fenster",
+    "x": -54,
+    "y": -106
+   },
+   {
+    "kind": "licht",
+    "x": 20,
+    "y": -57
+   },
+   {
+    "kind": "fenster",
+    "x": 19,
+    "y": -106
+   },
+   {
+    "kind": "fenster",
+    "x": 80,
+    "y": -106
+   },
+   {
+    "kind": "fenster",
+    "x": 69,
+    "y": -44
+   }
+  ]
+ },
+ "blacksmith_stage_1": {
+  "anchor": 74,
+  "ground": 86,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": 3,
+    "y": -35
+   },
+   {
+    "kind": "rauch",
+    "x": -2,
+    "y": -84
+   }
+  ]
+ },
+ "blacksmith_stage_2": {
+  "anchor": 113,
+  "ground": 154,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": -61,
+    "y": -153
+   },
+   {
+    "kind": "fenster",
+    "x": -14,
+    "y": -44
+   },
+   {
+    "kind": "feuer",
+    "x": 70,
+    "y": -30
+   },
+   {
+    "kind": "feuer",
+    "x": 103,
+    "y": -8
+   }
+  ]
+ },
+ "blacksmith_stage_3": {
+  "anchor": 139,
+  "ground": 224,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": 90,
+    "y": -222
+   },
+   {
+    "kind": "fenster",
+    "x": 70,
+    "y": -150
+   },
+   {
+    "kind": "feuer",
+    "x": -39,
+    "y": -17
+   },
+   {
+    "kind": "fenster",
+    "x": -45,
+    "y": -107
+   },
+   {
+    "kind": "feuer",
+    "x": 85,
+    "y": -46
+   },
+   {
+    "kind": "fenster",
+    "x": 35,
+    "y": -102
+   },
+   {
+    "kind": "fenster",
+    "x": 85,
+    "y": -102
+   },
+   {
+    "kind": "feuer",
+    "x": 93,
+    "y": -11
+   }
+  ]
+ },
+ "alchemist_stage_1": {
+  "anchor": 69,
+  "ground": 90,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 28,
+    "y": -42
+   },
+   {
+    "kind": "gift",
+    "x": 2,
+    "y": -25
+   },
+   {
+    "kind": "feuer",
+    "x": 74,
+    "y": 2
+   }
+  ]
+ },
+ "alchemist_stage_2": {
+  "anchor": 112,
+  "ground": 146,
+  "marks": [
+   {
+    "kind": "rauch",
+    "x": 35,
+    "y": -145
+   },
+   {
+    "kind": "gift",
+    "x": 26,
+    "y": -43
+   },
+   {
+    "kind": "feuer",
+    "x": 93,
+    "y": 4
+   }
+  ]
+ },
+ "alchemist_stage_3": {
+  "anchor": 126,
+  "ground": 211,
+  "marks": [
+   {
+    "kind": "gift",
+    "x": 54,
+    "y": -77
+   },
+   {
+    "kind": "rauch",
+    "x": -19,
+    "y": -210
+   },
+   {
+    "kind": "licht",
+    "x": -40,
+    "y": -55
+   },
+   {
+    "kind": "gift",
+    "x": -46,
+    "y": -106
+   },
+   {
+    "kind": "gift",
+    "x": 26,
+    "y": -42
+   },
+   {
+    "kind": "gift",
+    "x": 93,
+    "y": -42
+   },
+   {
+    "kind": "gift",
+    "x": 70,
+    "y": -17
+   }
+  ]
+ },
+ "chapel_stage_1": {
+  "anchor": 93,
+  "ground": 96,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": -13,
+    "y": -43
+   }
+  ]
+ },
+ "chapel_stage_2": {
+  "anchor": 104,
+  "ground": 155,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 33,
+    "y": -50
+   },
+   {
+    "kind": "fenster",
+    "x": -35,
+    "y": -46
+   },
+   {
+    "kind": "licht",
+    "x": -78,
+    "y": -24
+   }
+  ]
+ },
+ "chapel_stage_3": {
+  "anchor": 115,
+  "ground": 270,
+  "marks": [
+   {
+    "kind": "fenster",
+    "x": 21,
+    "y": -42
+   },
+   {
+    "kind": "fenster",
+    "x": 75,
+    "y": -42
+   },
+   {
+    "kind": "licht",
+    "x": -20,
+    "y": -53
+   },
+   {
+    "kind": "fenster",
+    "x": -53,
+    "y": -108
+   },
+   {
+    "kind": "licht",
+    "x": 123,
+    "y": -24
+   }
+  ]
+ },
+ "barracks_stage_1": {
+  "anchor": 90,
+  "ground": 89,
+  "marks": []
+ },
+ "barracks_stage_2": {
+  "anchor": 116,
+  "ground": 128,
+  "marks": [
+   {
+    "kind": "fenster",
+    "x": -4,
+    "y": -89
+   },
+   {
+    "kind": "fenster",
+    "x": 8,
+    "y": -44
+   }
+  ]
+ },
+ "barracks_stage_3": {
+  "anchor": 137,
+  "ground": 237,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": -21,
+    "y": -56
+   },
+   {
+    "kind": "feuer",
+    "x": 77,
+    "y": -56
+   },
+   {
+    "kind": "licht",
+    "x": 27,
+    "y": -86
+   },
+   {
+    "kind": "fenster",
+    "x": -66,
+    "y": -104
+   },
+   {
+    "kind": "fenster",
+    "x": -66,
+    "y": -156
+   }
+  ]
+ },
+ "holzlager": {
+  "anchor": 45,
+  "ground": 60,
+  "marks": []
+ },
+ "brunnen": {
+  "anchor": 45,
+  "ground": 86,
+  "marks": []
+ },
+ "anschlagbrett": {
+  "anchor": 32,
+  "ground": 58,
+  "marks": []
+ },
+ "wegweiser": {
+  "anchor": 23,
+  "ground": 74,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 16,
+    "y": -50
+   }
+  ]
+ },
+ "wagen": {
+  "anchor": 54,
+  "ground": 58,
+  "marks": []
+ },
+ "laterne_pfahl": {
+  "anchor": 22,
+  "ground": 84,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": 15,
+    "y": -54
+   }
+  ]
+ },
+ "baum_eiche": {
+  "anchor": 82,
+  "ground": 175,
+  "marks": []
+ },
+ "baum_kiefer": {
+  "anchor": 76,
+  "ground": 185,
+  "marks": []
+ },
+ "baum_laub": {
+  "anchor": 65,
+  "ground": 160,
+  "marks": []
+ },
+ "busch": {
+  "anchor": 27,
+  "ground": 44,
+  "marks": []
+ },
+ "farnbusch": {
+  "anchor": 29,
+  "ground": 34,
+  "marks": []
+ },
+ "zaun": {
+  "anchor": 43,
+  "ground": 34,
+  "marks": []
+ },
+ "gras_hoch": {
+  "anchor": 23,
+  "ground": 24,
+  "marks": []
+ },
+ "farn": {
+  "anchor": 24,
+  "ground": 26,
+  "marks": []
+ },
+ "wiese": {
+  "anchor": 23,
+  "ground": 20,
+  "marks": []
+ },
+ "fels_gruppe": {
+  "anchor": 30,
+  "ground": 34,
+  "marks": []
+ },
+ "bannermast": {
+  "anchor": 36,
+  "ground": 96,
+  "marks": []
+ },
+ "hoftor": {
+  "anchor": 72,
+  "ground": 100,
+  "marks": []
+ },
+ "wohnhaus_ziegel": {
+  "anchor": 51,
+  "ground": 132,
+  "marks": []
+ },
+ "wohnhaus_schiefer": {
+  "anchor": 52,
+  "ground": 138,
+  "marks": []
+ },
+ "wohnhaus_stroh": {
+  "anchor": 52,
+  "ground": 100,
+  "marks": []
+ }
+}
