@@ -1883,5 +1883,173 @@
       "x": 91,
       "y": 165
     }
+  },
+  "fx_aura_wut": {
+    "file": "fx_aura_wut.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_wut_front": {
+    "file": "fx_aura_wut_front.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_tempo": {
+    "file": "fx_aura_tempo.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_tempo_front": {
+    "file": "fx_aura_tempo_front.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_schutz": {
+    "file": "fx_aura_schutz.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_schutz_front": {
+    "file": "fx_aura_schutz_front.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_lebensraub": {
+    "file": "fx_aura_lebensraub.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_lebensraub_front": {
+    "file": "fx_aura_lebensraub_front.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_schatten": {
+    "file": "fx_aura_schatten.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_schatten_front": {
+    "file": "fx_aura_schatten_front.png",
+    "frameWidth": 128,
+    "frameHeight": 112,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 105
+    }
+  },
+  "fx_aura_druckwelle": {
+    "file": "fx_aura_druckwelle.png",
+    "frameWidth": 176,
+    "frameHeight": 112,
+    "frames": 12,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 88,
+      "y": 105
+    }
+  },
+  "fx_aura_druckwelle_front": {
+    "file": "fx_aura_druckwelle_front.png",
+    "frameWidth": 176,
+    "frameHeight": 112,
+    "frames": 12,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 88,
+      "y": 105
+    }
+  },
+  "fx_aura_bannkreis": {
+    "file": "fx_aura_bannkreis.png",
+    "frameWidth": 176,
+    "frameHeight": 112,
+    "frames": 12,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 88,
+      "y": 105
+    }
+  },
+  "fx_aura_bannkreis_front": {
+    "file": "fx_aura_bannkreis_front.png",
+    "frameWidth": 176,
+    "frameHeight": 112,
+    "frames": 12,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 88,
+      "y": 105
+    }
   }
 }

@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "rougeMarv",
+  "short_name": "rougeMarv",
+  "description": "Pixel-Art-Auto-Battler: Dein Held läuft und kämpft von selbst, du wählst Fähigkeiten und Beute.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["games"],
+  "icons": [
+    { "src": "generated/ui/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "generated/ui/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "generated/ui/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
