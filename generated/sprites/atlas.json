@@ -1587,7 +1587,7 @@
     "file": "icons.png",
     "frameWidth": 32,
     "frameHeight": 32,
-    "frames": 48,
+    "frames": 94,
     "fps": 1,
     "loop": false,
     "anchor": {
@@ -1642,7 +1642,53 @@
       "bow_elfen",
       "helmet_waldlaeufer",
       "armor_waldlaeufer",
-      "boots_waldlaeufer"
+      "boots_waldlaeufer",
+      "ruestung_helm_lederkappe",
+      "ruestung_helm_eisenkappe",
+      "ruestung_helm_visierhelm",
+      "ruestung_helm_kronenhelm",
+      "ruestung_helm_offenes_visier",
+      "ruestung_helm_daemmerwacht",
+      "ruestung_helm_assassine_kapuze",
+      "ruestung_helm_warlock_kapuze",
+      "ruestung_brust_kettenweste",
+      "ruestung_brust_kettenhemd",
+      "ruestung_brust_schuppenpanzer",
+      "ruestung_brust_plattenharnisch",
+      "ruestung_brust_lederwams",
+      "ruestung_brust_jaegerwams",
+      "ruestung_brust_spaeherleder",
+      "ruestung_brust_waldlaeuferwams",
+      "ruestung_brust_assassine_brigantine",
+      "ruestung_brust_warlock_kultrobe",
+      "ruestung_beine_leichte_lederhose",
+      "ruestung_beine_eisenschienen",
+      "ruestung_beine_schuppenstiefel",
+      "ruestung_beine_goldsabatons",
+      "ruestung_beine_assassine_schleichstiefel",
+      "ruestung_beine_warlock_tuchrock",
+      "ruestung_unique_wachsamkeit",
+      "ruestung_unique_letzter_wall",
+      "ruestung_unique_windlaeufer",
+      "waffe_schwert_holz",
+      "waffe_unique_skateboard",
+      "waffe_grossschwert_zweihaender",
+      "waffe_grossschwert_bastard",
+      "waffe_grossschwert_runenklinge",
+      "waffe_grossschwert_drachenklinge",
+      "waffe_dolch_rostig",
+      "waffe_dolch_stilett",
+      "waffe_dolch_parierdolch",
+      "waffe_dolch_schattenklinge",
+      "waffe_dolch_giftzahn",
+      "waffe_stab_wanderstab",
+      "waffe_stab_runenstab",
+      "waffe_stab_frostzepter",
+      "waffe_stab_erzmagier",
+      "waffe_necro_knochenstab",
+      "waffe_necro_grabstab",
+      "waffe_necro_seelenlaterne",
+      "waffe_necro_todessense"
     ]
   },
   "font": {
@@ -2050,6 +2096,54 @@
     "anchor": {
       "x": 88,
       "y": 105
+    }
+  },
+  "bat_fly": {
+    "file": "bat_fly.png",
+    "frameWidth": 72,
+    "frameHeight": 56,
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 36,
+      "y": 52
+    }
+  },
+  "bat_dive": {
+    "file": "bat_dive.png",
+    "frameWidth": 72,
+    "frameHeight": 56,
+    "frames": 6,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 52
+    }
+  },
+  "bat_hit": {
+    "file": "bat_hit.png",
+    "frameWidth": 72,
+    "frameHeight": 56,
+    "frames": 1,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 52
+    }
+  },
+  "bat_death": {
+    "file": "bat_death.png",
+    "frameWidth": 72,
+    "frameHeight": 56,
+    "frames": 4,
+    "fps": 8,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 52
     }
   }
 }
