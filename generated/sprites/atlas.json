@@ -2145,5 +2145,17 @@
       "x": 36,
       "y": 52
     }
+  },
+  "fx_teleport": {
+    "file": "fx_teleport.png",
+    "frameWidth": 56,
+    "frameHeight": 56,
+    "frames": 8,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 28,
+      "y": 48
+    }
   }
 }
