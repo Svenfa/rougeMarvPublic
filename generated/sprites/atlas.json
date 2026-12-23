@@ -1587,9 +1587,10 @@
     "file": "icons.png",
     "frameWidth": 32,
     "frameHeight": 32,
-    "frames": 94,
+    "frames": 151,
     "fps": 1,
     "loop": false,
+    "columns": 128,
     "anchor": {
       "x": 16,
       "y": 16
@@ -1688,7 +1689,64 @@
       "waffe_necro_knochenstab",
       "waffe_necro_grabstab",
       "waffe_necro_seelenlaterne",
-      "waffe_necro_todessense"
+      "waffe_necro_todessense",
+      "waffe_armbrust_handarmbrust",
+      "waffe_armbrust_belagerung",
+      "ruestung_helm_feuerkrone_kapuze",
+      "ruestung_brust_pyromanten_gewand",
+      "ruestung_beine_pyromanten_schleppe",
+      "ruestung_helm_runenreif",
+      "ruestung_brust_runenrobe",
+      "ruestung_beine_runenrock_stiefel",
+      "ruestung_helm_erzmagier_spitzhut",
+      "ruestung_brust_erzmagier_robe",
+      "ruestung_beine_erzmagier_schnabelschuhe",
+      "ruestung_helm_nekromant_schaedelkrone",
+      "ruestung_brust_nekromant_rippenharnisch",
+      "ruestung_beine_nekromant_knochenschienen",
+      "ruestung_helm_druiden_geweih",
+      "ruestung_brust_sumpf_rindenpanzer",
+      "ruestung_beine_moor_wurzelstiefel",
+      "ruestung_helm_spaeher_visierkappe",
+      "ruestung_brust_giftmeister_harnisch",
+      "ruestung_beine_waldlaeufer_stiefel",
+      "ruestung_helm_nachtfuerst_maske",
+      "ruestung_brust_ninja_kettenagi",
+      "ruestung_beine_nachtfuerst_schienen",
+      "ruestung_helm_ninja_stirnband",
+      "ruestung_brust_duellanten_wams",
+      "ruestung_beine_ninja_tabi",
+      "ruestung_helm_jaegerhut_feder",
+      "ruestung_beine_jaeger_gamaschen",
+      "ruestung_helm_wolfspelz_haube",
+      "ruestung_brust_baerenfell_harnisch",
+      "ruestung_beine_pelzstiefel",
+      "ruestung_helm_berserker_hoerner",
+      "ruestung_helm_zwergen_stollenhelm",
+      "ruestung_brust_zwergen_runenplatte",
+      "ruestung_beine_zwergen_stampfer",
+      "ruestung_helm_topfhelm_kreuz",
+      "ruestung_brust_turnierharnisch",
+      "ruestung_beine_turniersabatons",
+      "ruestung_helm_paladin_fluegel",
+      "ruestung_brust_paladin_sonnenharnisch",
+      "ruestung_beine_paladin_beinschienen",
+      "ruestung_helm_krypta_grabhelm",
+      "ruestung_brust_krypta_seelenharnisch",
+      "ruestung_beine_krypta_gruftschienen",
+      "sturm_hut",
+      "sturm_robe",
+      "sturm_rock",
+      "art_hieb",
+      "art_stich",
+      "art_wucht",
+      "art_feuer",
+      "art_eis",
+      "art_blitz",
+      "art_gift",
+      "art_schatten",
+      "art_licht",
+      "art_arkan"
     ]
   },
   "font": {
@@ -2168,6 +2226,30 @@
     "anchor": {
       "x": 14,
       "y": 36
+    }
+  },
+  "lightning_bolt_charge": {
+    "file": "lightning_bolt_charge.png",
+    "frameWidth": 44,
+    "frameHeight": 32,
+    "frames": 6,
+    "fps": 24,
+    "loop": true,
+    "anchor": {
+      "x": 27,
+      "y": 16
+    }
+  },
+  "lightning_bolt": {
+    "file": "lightning_bolt.png",
+    "frameWidth": 44,
+    "frameHeight": 32,
+    "frames": 6,
+    "fps": 24,
+    "loop": true,
+    "anchor": {
+      "x": 27,
+      "y": 16
     }
   }
 }
