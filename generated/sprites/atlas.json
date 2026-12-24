@@ -2264,5 +2264,221 @@
       "x": 48,
       "y": 128
     }
+  },
+  "swamp_lantern": {
+    "file": "swamp_lantern.png",
+    "frameWidth": 28,
+    "frameHeight": 68,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": {
+      "x": 14,
+      "y": 66
+    }
+  },
+  "swamp_mushrooms": {
+    "file": "swamp_mushrooms.png",
+    "frameWidth": 36,
+    "frameHeight": 32,
+    "frames": 4,
+    "fps": 4,
+    "loop": true,
+    "anchor": {
+      "x": 18,
+      "y": 30
+    }
+  },
+  "bog_toad_idle": {
+    "file": "bog_toad_idle.png",
+    "frameWidth": 68,
+    "frameHeight": 52,
+    "frames": 4,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 34,
+      "y": 50
+    }
+  },
+  "bog_toad_walk": {
+    "file": "bog_toad_walk.png",
+    "frameWidth": 68,
+    "frameHeight": 52,
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "anchor": {
+      "x": 34,
+      "y": 50
+    }
+  },
+  "bog_toad_attack": {
+    "file": "bog_toad_attack.png",
+    "frameWidth": 68,
+    "frameHeight": 52,
+    "frames": 7,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 34,
+      "y": 50
+    }
+  },
+  "bog_toad_hit": {
+    "file": "bog_toad_hit.png",
+    "frameWidth": 68,
+    "frameHeight": 52,
+    "frames": 3,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 34,
+      "y": 50
+    }
+  },
+  "bog_toad_death": {
+    "file": "bog_toad_death.png",
+    "frameWidth": 68,
+    "frameHeight": 52,
+    "frames": 5,
+    "fps": 8,
+    "loop": false,
+    "anchor": {
+      "x": 34,
+      "y": 50
+    }
+  },
+  "bog_knight_idle": {
+    "file": "bog_knight_idle.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 4,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "bog_knight_walk": {
+    "file": "bog_knight_walk.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "bog_knight_attack": {
+    "file": "bog_knight_attack.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 8,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "bog_knight_hit": {
+    "file": "bog_knight_hit.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 3,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "bog_knight_death": {
+    "file": "bog_knight_death.png",
+    "frameWidth": 96,
+    "frameHeight": 86,
+    "frames": 5,
+    "fps": 6,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 84
+    }
+  },
+  "bog_idol_idle": {
+    "file": "bog_idol_idle.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 8,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "bog_idol_slam": {
+    "file": "bog_idol_slam.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 16,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "bog_idol_roar": {
+    "file": "bog_idol_roar.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 13,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "bog_idol_hit": {
+    "file": "bog_idol_hit.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 4,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "bog_idol_death": {
+    "file": "bog_idol_death.png",
+    "frameWidth": 244,
+    "frameHeight": 192,
+    "frames": 10,
+    "fps": 8,
+    "loop": false,
+    "anchor": {
+      "x": 136,
+      "y": 186
+    }
+  },
+  "bog_idol_roots": {
+    "file": "bog_idol_roots.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 32,
+      "y": 74
+    }
   }
 }
