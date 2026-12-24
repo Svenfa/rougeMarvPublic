@@ -2696,5 +2696,221 @@
       "x": 32,
       "y": 74
     }
+  },
+  "mine_lamp": {
+    "file": "mine_lamp.png",
+    "frameWidth": 24,
+    "frameHeight": 40,
+    "frames": 4,
+    "fps": 7,
+    "loop": true,
+    "anchor": {
+      "x": 12,
+      "y": 38
+    }
+  },
+  "mine_crystal": {
+    "file": "mine_crystal.png",
+    "frameWidth": 32,
+    "frameHeight": 36,
+    "frames": 4,
+    "fps": 6,
+    "loop": true,
+    "anchor": {
+      "x": 16,
+      "y": 34
+    }
+  },
+  "mine_goblin_idle": {
+    "file": "mine_goblin_idle.png",
+    "frameWidth": 84,
+    "frameHeight": 72,
+    "frames": 4,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 42,
+      "y": 70
+    }
+  },
+  "mine_goblin_walk": {
+    "file": "mine_goblin_walk.png",
+    "frameWidth": 84,
+    "frameHeight": 72,
+    "frames": 6,
+    "fps": 9,
+    "loop": true,
+    "anchor": {
+      "x": 42,
+      "y": 70
+    }
+  },
+  "mine_goblin_attack": {
+    "file": "mine_goblin_attack.png",
+    "frameWidth": 84,
+    "frameHeight": 72,
+    "frames": 7,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 70
+    }
+  },
+  "mine_goblin_hit": {
+    "file": "mine_goblin_hit.png",
+    "frameWidth": 84,
+    "frameHeight": 72,
+    "frames": 3,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 70
+    }
+  },
+  "mine_goblin_death": {
+    "file": "mine_goblin_death.png",
+    "frameWidth": 84,
+    "frameHeight": 72,
+    "frames": 5,
+    "fps": 7,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 70
+    }
+  },
+  "mine_golem_idle": {
+    "file": "mine_golem_idle.png",
+    "frameWidth": 96,
+    "frameHeight": 84,
+    "frames": 4,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 82
+    }
+  },
+  "mine_golem_walk": {
+    "file": "mine_golem_walk.png",
+    "frameWidth": 96,
+    "frameHeight": 84,
+    "frames": 6,
+    "fps": 8,
+    "loop": true,
+    "anchor": {
+      "x": 48,
+      "y": 82
+    }
+  },
+  "mine_golem_attack": {
+    "file": "mine_golem_attack.png",
+    "frameWidth": 96,
+    "frameHeight": 84,
+    "frames": 6,
+    "fps": 11,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 82
+    }
+  },
+  "mine_golem_hit": {
+    "file": "mine_golem_hit.png",
+    "frameWidth": 96,
+    "frameHeight": 84,
+    "frames": 3,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 82
+    }
+  },
+  "mine_golem_death": {
+    "file": "mine_golem_death.png",
+    "frameWidth": 96,
+    "frameHeight": 84,
+    "frames": 5,
+    "fps": 6,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 82
+    }
+  },
+  "mine_colossus_idle": {
+    "file": "mine_colossus_idle.png",
+    "frameWidth": 248,
+    "frameHeight": 196,
+    "frames": 8,
+    "fps": 5,
+    "loop": true,
+    "anchor": {
+      "x": 132,
+      "y": 190
+    }
+  },
+  "mine_colossus_slam": {
+    "file": "mine_colossus_slam.png",
+    "frameWidth": 248,
+    "frameHeight": 196,
+    "frames": 16,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 132,
+      "y": 190
+    }
+  },
+  "mine_colossus_roar": {
+    "file": "mine_colossus_roar.png",
+    "frameWidth": 248,
+    "frameHeight": 196,
+    "frames": 13,
+    "fps": 10,
+    "loop": false,
+    "anchor": {
+      "x": 132,
+      "y": 190
+    }
+  },
+  "mine_colossus_hit": {
+    "file": "mine_colossus_hit.png",
+    "frameWidth": 248,
+    "frameHeight": 196,
+    "frames": 4,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 132,
+      "y": 190
+    }
+  },
+  "mine_colossus_death": {
+    "file": "mine_colossus_death.png",
+    "frameWidth": 248,
+    "frameHeight": 196,
+    "frames": 10,
+    "fps": 8,
+    "loop": false,
+    "anchor": {
+      "x": 132,
+      "y": 190
+    }
+  },
+  "mine_colossus_roots": {
+    "file": "mine_colossus_roots.png",
+    "frameWidth": 64,
+    "frameHeight": 80,
+    "frames": 14,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 32,
+      "y": 74
+    }
   }
 }
