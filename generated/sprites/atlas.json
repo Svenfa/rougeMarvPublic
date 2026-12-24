@@ -1587,7 +1587,7 @@
     "file": "icons.png",
     "frameWidth": 32,
     "frameHeight": 32,
-    "frames": 151,
+    "frames": 152,
     "fps": 1,
     "loop": false,
     "columns": 128,
@@ -1673,6 +1673,7 @@
       "ruestung_unique_windlaeufer",
       "waffe_schwert_holz",
       "waffe_unique_skateboard",
+      "waffe_wucht_sonnenkolben",
       "waffe_grossschwert_zweihaender",
       "waffe_grossschwert_bastard",
       "waffe_grossschwert_runenklinge",
@@ -2250,6 +2251,18 @@
     "anchor": {
       "x": 27,
       "y": 16
+    }
+  },
+  "fx_magic_hammer": {
+    "file": "fx_magic_hammer.png",
+    "frameWidth": 96,
+    "frameHeight": 144,
+    "frames": 12,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 128
     }
   }
 }
