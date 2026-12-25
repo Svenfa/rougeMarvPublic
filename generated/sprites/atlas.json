@@ -2169,23 +2169,11 @@
       "y": 52
     }
   },
-  "bat_dive": {
-    "file": "bat_dive.png",
-    "frameWidth": 72,
-    "frameHeight": 56,
-    "frames": 6,
-    "fps": 10,
-    "loop": false,
-    "anchor": {
-      "x": 36,
-      "y": 52
-    }
-  },
   "bat_hit": {
     "file": "bat_hit.png",
     "frameWidth": 72,
     "frameHeight": 56,
-    "frames": 1,
+    "frames": 2,
     "fps": 10,
     "loop": false,
     "anchor": {
@@ -2197,7 +2185,7 @@
     "file": "bat_death.png",
     "frameWidth": 72,
     "frameHeight": 56,
-    "frames": 4,
+    "frames": 5,
     "fps": 8,
     "loop": false,
     "anchor": {
@@ -2911,6 +2899,54 @@
     "anchor": {
       "x": 32,
       "y": 74
+    }
+  },
+  "bat_shoot": {
+    "file": "bat_shoot.png",
+    "frameWidth": 72,
+    "frameHeight": 56,
+    "frames": 10,
+    "fps": 12,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 52
+    }
+  },
+  "bat_flee": {
+    "file": "bat_flee.png",
+    "frameWidth": 72,
+    "frameHeight": 56,
+    "frames": 4,
+    "fps": 12,
+    "loop": true,
+    "anchor": {
+      "x": 36,
+      "y": 52
+    }
+  },
+  "bat_shot": {
+    "file": "bat_shot.png",
+    "frameWidth": 24,
+    "frameHeight": 24,
+    "frames": 3,
+    "fps": 14,
+    "loop": true,
+    "anchor": {
+      "x": 12,
+      "y": 12
+    }
+  },
+  "bat_shot_hit": {
+    "file": "bat_shot_hit.png",
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "frames": 3,
+    "fps": 18,
+    "loop": false,
+    "anchor": {
+      "x": 16,
+      "y": 16
     }
   }
 }
