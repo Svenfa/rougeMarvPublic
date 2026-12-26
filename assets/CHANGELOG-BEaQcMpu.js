@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.60 – 26.12.2026
+
+### Verbessert
+
+- Kleinere Verbesserungen im Hintergrund.
+
 ## 0.21.59 – 26.12.2026
 
 ### Verbessert
