@@ -2,6 +2,18 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.62 – 26.12.2026
+
+### Verbessert
+
+- Prägungen auf neuer Beute des Waldläufers sind nur noch halb so groß, damit er in späten Gebieten nicht zu leicht gewinnt.
+- Die Diener des Warlocks nutzen jetzt Angriffstempo und Krits deiner Ausrüstung, und Lebensraub heilt ihn auch bei ihren Treffern.
+- Gegner drängen langsamer an den Dienern des Warlocks vorbei.
+
+### Behoben
+
+- Die Kapuzen und der Hut der Magierpfade sitzen sauber am Kopf, ohne Streupixel oder abgelöste Teile.
+
 ## 0.21.61 – 26.12.2026
 
 ### Neu
