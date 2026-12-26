@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.64 – 26.12.2026
+
+### Verbessert
+
+- Der Laden zeigt bei jedem Item die Art, ob dein Held es anlegen kann und mit grünen und roten Pfeilen den Unterschied zu deiner Ausrüstung.
+
 ## 0.21.63 – 26.12.2026
 
 ### Behoben
