@@ -119,18 +119,6 @@
       "y": 3
     }
   },
-  "fx_arcane_slam": {
-    "file": "fx_arcane_slam.png",
-    "frameWidth": 272,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 136,
-      "y": 90
-    }
-  },
   "fx_upswing": {
     "file": "fx_upswing.png",
     "frameWidth": 98,
@@ -153,30 +141,6 @@
     "anchor": {
       "x": 74,
       "y": 101
-    }
-  },
-  "fx_wuchtstoss": {
-    "file": "fx_wuchtstoss.png",
-    "frameWidth": 192,
-    "frameHeight": 110,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 96,
-      "y": 90
-    }
-  },
-  "fx_druckwelle": {
-    "file": "fx_druckwelle.png",
-    "frameWidth": 192,
-    "frameHeight": 110,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 96,
-      "y": 90
     }
   },
   "rat_flight": {
@@ -225,174 +189,6 @@
     "anchor": {
       "x": 36,
       "y": 40
-    }
-  },
-  "fx_magic_meteor": {
-    "file": "fx_magic_meteor.png",
-    "frameWidth": 192,
-    "frameHeight": 160,
-    "frames": 21,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 96,
-      "y": 136
-    }
-  },
-  "meteor_plume": {
-    "file": "meteor_plume.png",
-    "frameWidth": 48,
-    "frameHeight": 48,
-    "frames": 24,
-    "fps": 100,
-    "loop": false,
-    "anchor": {
-      "x": 24,
-      "y": 24
-    }
-  },
-  "fx_magic_holy": {
-    "file": "fx_magic_holy.png",
-    "frameWidth": 128,
-    "frameHeight": 160,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 144
-    }
-  },
-  "fx_lightning": {
-    "file": "fx_lightning.png",
-    "frameWidth": 128,
-    "frameHeight": 160,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 144
-    }
-  },
-  "fx_magic_chain": {
-    "file": "fx_magic_chain.png",
-    "frameWidth": 104,
-    "frameHeight": 80,
-    "frames": 8,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 52,
-      "y": 68
-    }
-  },
-  "fx_magic_firering": {
-    "file": "fx_magic_firering.png",
-    "frameWidth": 192,
-    "frameHeight": 124,
-    "frames": 14,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 96,
-      "y": 100
-    }
-  },
-  "fx_magic_frostnova": {
-    "file": "fx_magic_frostnova.png",
-    "frameWidth": 192,
-    "frameHeight": 124,
-    "frames": 14,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 96,
-      "y": 100
-    }
-  },
-  "fx_magic_phoenix": {
-    "file": "fx_magic_phoenix.png",
-    "frameWidth": 192,
-    "frameHeight": 124,
-    "frames": 14,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 96,
-      "y": 100
-    }
-  },
-  "fx_magic_timewarp": {
-    "file": "fx_magic_timewarp.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_explosion": {
-    "file": "fx_explosion.png",
-    "frameWidth": 112,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 56,
-      "y": 86
-    }
-  },
-  "fx_magic_soul": {
-    "file": "fx_magic_soul.png",
-    "frameWidth": 80,
-    "frameHeight": 96,
-    "frames": 10,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 40,
-      "y": 86
-    }
-  },
-  "fx_magic_spark": {
-    "file": "fx_magic_spark.png",
-    "frameWidth": 80,
-    "frameHeight": 96,
-    "frames": 10,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 40,
-      "y": 86
-    }
-  },
-  "fx_frost": {
-    "file": "fx_frost.png",
-    "frameWidth": 80,
-    "frameHeight": 96,
-    "frames": 10,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 40,
-      "y": 86
-    }
-  },
-  "fx_ember": {
-    "file": "fx_ember.png",
-    "frameWidth": 80,
-    "frameHeight": 96,
-    "frames": 10,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 40,
-      "y": 86
     }
   },
   "magic_bolt_charge": {
@@ -465,186 +261,6 @@
     "anchor": {
       "x": 46,
       "y": 16
-    }
-  },
-  "fx_ice_shatter": {
-    "file": "fx_ice_shatter.png",
-    "frameWidth": 96,
-    "frameHeight": 88,
-    "frames": 12,
-    "fps": 26,
-    "loop": false,
-    "anchor": {
-      "x": 48,
-      "y": 44
-    }
-  },
-  "fx_falcon": {
-    "file": "fx_falcon.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_trap": {
-    "file": "fx_trap.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_mark": {
-    "file": "fx_mark.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_shadow": {
-    "file": "fx_shadow.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_evade": {
-    "file": "fx_evade.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 36,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_windstoss": {
-    "file": "fx_windstoss.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_push": {
-    "file": "fx_push.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 36,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_block": {
-    "file": "fx_block.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 36,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_wall": {
-    "file": "fx_wall.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_goldrain": {
-    "file": "fx_goldrain.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_hailArrow": {
-    "file": "fx_hailArrow.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_splinter": {
-    "file": "fx_splinter.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_volley": {
-    "file": "fx_volley.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 36,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
-    }
-  },
-  "fx_snipe": {
-    "file": "fx_snipe.png",
-    "frameWidth": 160,
-    "frameHeight": 124,
-    "frames": 12,
-    "fps": 36,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 107
     }
   },
   "bear_walk": {
@@ -1127,414 +743,6 @@
       "y": 17
     }
   },
-  "fx_crack": {
-    "file": "fx_crack.png",
-    "frameWidth": 104,
-    "frameHeight": 61,
-    "frames": 12,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": -10,
-      "y": 54
-    }
-  },
-  "fx_shockwave": {
-    "file": "fx_shockwave.png",
-    "frameWidth": 104,
-    "frameHeight": 61,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": -1,
-      "y": 54
-    }
-  },
-  "fx_spin": {
-    "file": "fx_spin.png",
-    "frameWidth": 160,
-    "frameHeight": 84,
-    "frames": 9,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 80,
-      "y": 42
-    }
-  },
-  "fx_orbit": {
-    "file": "fx_orbit.png",
-    "frameWidth": 160,
-    "frameHeight": 84,
-    "frames": 12,
-    "fps": 30,
-    "loop": true,
-    "anchor": {
-      "x": 80,
-      "y": 42
-    }
-  },
-  "fx_cyclone": {
-    "file": "fx_cyclone.png",
-    "frameWidth": 160,
-    "frameHeight": 84,
-    "frames": 12,
-    "fps": 30,
-    "loop": true,
-    "anchor": {
-      "x": 80,
-      "y": 42
-    }
-  },
-  "fx_judgement": {
-    "file": "fx_judgement.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_inferno": {
-    "file": "fx_inferno.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_charge": {
-    "file": "fx_charge.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 0,
-      "y": 96
-    }
-  },
-  "fx_shield": {
-    "file": "fx_shield.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_shieldHit": {
-    "file": "fx_shieldHit.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_stun": {
-    "file": "fx_stun.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_retaliate": {
-    "file": "fx_retaliate.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_shout": {
-    "file": "fx_shout.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_execute": {
-    "file": "fx_execute.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_echo": {
-    "file": "fx_echo.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_counter": {
-    "file": "fx_counter.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_haste": {
-    "file": "fx_haste.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_fury": {
-    "file": "fx_fury.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_gold": {
-    "file": "fx_gold.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 10,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_giftklinge": {
-    "file": "fx_dagger_giftklinge.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_doppelstich": {
-    "file": "fx_dagger_doppelstich.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_meuchelstoss": {
-    "file": "fx_dagger_meuchelstoss.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_schattenmal": {
-    "file": "fx_dagger_schattenmal.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_jagdfieber": {
-    "file": "fx_dagger_jagdfieber.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_kehlenschnitt": {
-    "file": "fx_dagger_kehlenschnitt.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_wurfmesser": {
-    "file": "fx_dagger_wurfmesser.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_laehmstich": {
-    "file": "fx_dagger_laehmstich.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_nebelschleier": {
-    "file": "fx_dagger_nebelschleier.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_schattenklinge": {
-    "file": "fx_dagger_schattenklinge.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_hinterhalt": {
-    "file": "fx_dagger_hinterhalt.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_tausend_schnitte": {
-    "file": "fx_dagger_tausend_schnitte.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_seuchenklinge": {
-    "file": "fx_dagger_seuchenklinge.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_schattenfuerst": {
-    "file": "fx_dagger_schattenfuerst.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 12,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
-  "fx_dagger_flurry": {
-    "file": "fx_dagger_flurry.png",
-    "frameWidth": 128,
-    "frameHeight": 100,
-    "frames": 5,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 96
-    }
-  },
   "chest": {
     "file": "chest.png",
     "frameWidth": 64,
@@ -1797,126 +1005,6 @@
       "Z": 266
     }
   },
-  "fx_cf_nekro_beschwoerung": {
-    "file": "fx_cf_nekro_beschwoerung.png",
-    "frameWidth": 61,
-    "frameHeight": 72,
-    "frames": 15,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 30,
-      "y": 71
-    }
-  },
-  "fx_cf_frostnova": {
-    "file": "fx_cf_frostnova.png",
-    "frameWidth": 78,
-    "frameHeight": 72,
-    "frames": 15,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 39,
-      "y": 71
-    }
-  },
-  "fx_cf_firering": {
-    "file": "fx_cf_firering.png",
-    "frameWidth": 184,
-    "frameHeight": 72,
-    "frames": 12,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 92,
-      "y": 71
-    }
-  },
-  "fx_cf_chain": {
-    "file": "fx_cf_chain.png",
-    "frameWidth": 132,
-    "frameHeight": 56,
-    "frames": 11,
-    "fps": 16,
-    "loop": false,
-    "anchor": {
-      "x": 66,
-      "y": 54
-    }
-  },
-  "fx_cf_judgement": {
-    "file": "fx_cf_judgement.png",
-    "frameWidth": 92,
-    "frameHeight": 89,
-    "frames": 15,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 46,
-      "y": 88
-    }
-  },
-  "fx_cf_inferno": {
-    "file": "fx_cf_inferno.png",
-    "frameWidth": 68,
-    "frameHeight": 92,
-    "frames": 15,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 34,
-      "y": 91
-    }
-  },
-  "fx_cf_phoenix": {
-    "file": "fx_cf_phoenix.png",
-    "frameWidth": 122,
-    "frameHeight": 99,
-    "frames": 15,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 61,
-      "y": 98
-    }
-  },
-  "fx_cf_explosion": {
-    "file": "fx_cf_explosion.png",
-    "frameWidth": 85,
-    "frameHeight": 82,
-    "frames": 19,
-    "fps": 16,
-    "loop": false,
-    "anchor": {
-      "x": 42,
-      "y": 81
-    }
-  },
-  "fx_cf_ember": {
-    "file": "fx_cf_ember.png",
-    "frameWidth": 46,
-    "frameHeight": 46,
-    "frames": 15,
-    "fps": 16,
-    "loop": false,
-    "anchor": {
-      "x": 23,
-      "y": 45
-    }
-  },
-  "fx_cf_nekro_verlangsamung": {
-    "file": "fx_cf_nekro_verlangsamung.png",
-    "frameWidth": 63,
-    "frameHeight": 58,
-    "frames": 15,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 31,
-      "y": 57
-    }
-  },
   "skeleton_summon": {
     "file": "skeleton_summon.png",
     "frameWidth": 112,
@@ -1989,174 +1077,6 @@
       "y": 165
     }
   },
-  "fx_aura_wut": {
-    "file": "fx_aura_wut.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_wut_front": {
-    "file": "fx_aura_wut_front.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_tempo": {
-    "file": "fx_aura_tempo.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_tempo_front": {
-    "file": "fx_aura_tempo_front.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_schutz": {
-    "file": "fx_aura_schutz.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_schutz_front": {
-    "file": "fx_aura_schutz_front.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_lebensraub": {
-    "file": "fx_aura_lebensraub.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_lebensraub_front": {
-    "file": "fx_aura_lebensraub_front.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_schatten": {
-    "file": "fx_aura_schatten.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_schatten_front": {
-    "file": "fx_aura_schatten_front.png",
-    "frameWidth": 128,
-    "frameHeight": 112,
-    "frames": 14,
-    "fps": 14,
-    "loop": false,
-    "anchor": {
-      "x": 64,
-      "y": 105
-    }
-  },
-  "fx_aura_druckwelle": {
-    "file": "fx_aura_druckwelle.png",
-    "frameWidth": 176,
-    "frameHeight": 112,
-    "frames": 12,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 88,
-      "y": 105
-    }
-  },
-  "fx_aura_druckwelle_front": {
-    "file": "fx_aura_druckwelle_front.png",
-    "frameWidth": 176,
-    "frameHeight": 112,
-    "frames": 12,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 88,
-      "y": 105
-    }
-  },
-  "fx_aura_bannkreis": {
-    "file": "fx_aura_bannkreis.png",
-    "frameWidth": 176,
-    "frameHeight": 112,
-    "frames": 12,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 88,
-      "y": 105
-    }
-  },
-  "fx_aura_bannkreis_front": {
-    "file": "fx_aura_bannkreis_front.png",
-    "frameWidth": 176,
-    "frameHeight": 112,
-    "frames": 12,
-    "fps": 20,
-    "loop": false,
-    "anchor": {
-      "x": 88,
-      "y": 105
-    }
-  },
   "bat_fly": {
     "file": "bat_fly.png",
     "frameWidth": 72,
@@ -2193,30 +1113,6 @@
       "y": 52
     }
   },
-  "fx_teleport": {
-    "file": "fx_teleport.png",
-    "frameWidth": 56,
-    "frameHeight": 56,
-    "frames": 8,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 28,
-      "y": 48
-    }
-  },
-  "fx_shuriken": {
-    "file": "fx_shuriken.png",
-    "frameWidth": 28,
-    "frameHeight": 28,
-    "frames": 8,
-    "fps": 30,
-    "loop": false,
-    "anchor": {
-      "x": 14,
-      "y": 36
-    }
-  },
   "lightning_bolt_charge": {
     "file": "lightning_bolt_charge.png",
     "frameWidth": 44,
@@ -2239,18 +1135,6 @@
     "anchor": {
       "x": 27,
       "y": 16
-    }
-  },
-  "fx_magic_hammer": {
-    "file": "fx_magic_hammer.png",
-    "frameWidth": 96,
-    "frameHeight": 144,
-    "frames": 12,
-    "fps": 24,
-    "loop": false,
-    "anchor": {
-      "x": 48,
-      "y": 128
     }
   },
   "swamp_lantern": {
@@ -2947,6 +1831,1794 @@
     "anchor": {
       "x": 16,
       "y": 16
+    }
+  },
+  "fx_pfx_frostnova": {
+    "file": "fx_pfx_frostnova.png",
+    "frameWidth": 123,
+    "frameHeight": 42,
+    "frames": 32,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 33
+    }
+  },
+  "fx_pfx_frostnova_front": {
+    "file": "fx_pfx_frostnova_front.png",
+    "frameWidth": 123,
+    "frameHeight": 42,
+    "frames": 32,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 33
+    }
+  },
+  "fx_pfx_lightning": {
+    "file": "fx_pfx_lightning.png",
+    "frameWidth": 144,
+    "frameHeight": 233,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 72,
+      "y": 224
+    }
+  },
+  "fx_pfx_lightning_front": {
+    "file": "fx_pfx_lightning_front.png",
+    "frameWidth": 144,
+    "frameHeight": 233,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 72,
+      "y": 224
+    }
+  },
+  "fx_pfx_explosion": {
+    "file": "fx_pfx_explosion.png",
+    "frameWidth": 180,
+    "frameHeight": 129,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 90,
+      "y": 120
+    }
+  },
+  "fx_pfx_explosion_front": {
+    "file": "fx_pfx_explosion_front.png",
+    "frameWidth": 180,
+    "frameHeight": 129,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 90,
+      "y": 120
+    }
+  },
+  "fx_pfx_meteor": {
+    "file": "fx_pfx_meteor.png",
+    "frameWidth": 168,
+    "frameHeight": 159,
+    "frames": 24,
+    "fps": 16,
+    "loop": false,
+    "anchor": {
+      "x": 84,
+      "y": 150
+    }
+  },
+  "fx_pfx_meteor_front": {
+    "file": "fx_pfx_meteor_front.png",
+    "frameWidth": 168,
+    "frameHeight": 159,
+    "frames": 24,
+    "fps": 16,
+    "loop": false,
+    "anchor": {
+      "x": 84,
+      "y": 150
+    }
+  },
+  "fx_pfx_feuerring": {
+    "file": "fx_pfx_feuerring.png",
+    "frameWidth": 139,
+    "frameHeight": 69,
+    "frames": 27,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 71,
+      "y": 60
+    }
+  },
+  "fx_pfx_feuerring_front": {
+    "file": "fx_pfx_feuerring_front.png",
+    "frameWidth": 139,
+    "frameHeight": 69,
+    "frames": 27,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 71,
+      "y": 60
+    }
+  },
+  "fx_pfx_feuersaeule": {
+    "file": "fx_pfx_feuersaeule.png",
+    "frameWidth": 88,
+    "frameHeight": 119,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 110
+    }
+  },
+  "fx_pfx_feuersaeule_front": {
+    "file": "fx_pfx_feuersaeule_front.png",
+    "frameWidth": 88,
+    "frameHeight": 119,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 110
+    }
+  },
+  "fx_pfx_glut": {
+    "file": "fx_pfx_glut.png",
+    "frameWidth": 48,
+    "frameHeight": 63,
+    "frames": 17,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 24,
+      "y": 54
+    }
+  },
+  "fx_pfx_glut_front": {
+    "file": "fx_pfx_glut_front.png",
+    "frameWidth": 48,
+    "frameHeight": 63,
+    "frames": 17,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 24,
+      "y": 54
+    }
+  },
+  "fx_pfx_feuersturm": {
+    "file": "fx_pfx_feuersturm.png",
+    "frameWidth": 88,
+    "frameHeight": 104,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 96
+    }
+  },
+  "fx_pfx_beben": {
+    "file": "fx_pfx_beben.png",
+    "frameWidth": 140,
+    "frameHeight": 66,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 57
+    }
+  },
+  "fx_pfx_beben_front": {
+    "file": "fx_pfx_beben_front.png",
+    "frameWidth": 140,
+    "frameHeight": 66,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 57
+    }
+  },
+  "fx_pfx_erdspalter": {
+    "file": "fx_pfx_erdspalter.png",
+    "frameWidth": 159,
+    "frameHeight": 78,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 69,
+      "y": 69
+    }
+  },
+  "fx_pfx_erdspalter_front": {
+    "file": "fx_pfx_erdspalter_front.png",
+    "frameWidth": 159,
+    "frameHeight": 78,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 69,
+      "y": 69
+    }
+  },
+  "fx_pfx_goldwoge": {
+    "file": "fx_pfx_goldwoge.png",
+    "frameWidth": 124,
+    "frameHeight": 69,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 60
+    }
+  },
+  "fx_pfx_goldwoge_front": {
+    "file": "fx_pfx_goldwoge_front.png",
+    "frameWidth": 124,
+    "frameHeight": 69,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 60
+    }
+  },
+  "fx_pfx_kampfschrei": {
+    "file": "fx_pfx_kampfschrei.png",
+    "frameWidth": 136,
+    "frameHeight": 99,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 90
+    }
+  },
+  "fx_pfx_kampfschrei_front": {
+    "file": "fx_pfx_kampfschrei_front.png",
+    "frameWidth": 136,
+    "frameHeight": 99,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 90
+    }
+  },
+  "fx_pfx_druckwelle": {
+    "file": "fx_pfx_druckwelle.png",
+    "frameWidth": 168,
+    "frameHeight": 69,
+    "frames": 24,
+    "fps": 18,
+    "loop": false,
+    "anchor": {
+      "x": 84,
+      "y": 60
+    }
+  },
+  "fx_pfx_druckwelle_front": {
+    "file": "fx_pfx_druckwelle_front.png",
+    "frameWidth": 168,
+    "frameHeight": 69,
+    "frames": 24,
+    "fps": 18,
+    "loop": false,
+    "anchor": {
+      "x": 84,
+      "y": 60
+    }
+  },
+  "fx_pfx_bannkreis": {
+    "file": "fx_pfx_bannkreis.png",
+    "frameWidth": 86,
+    "frameHeight": 69,
+    "frames": 14,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 45,
+      "y": 60
+    }
+  },
+  "fx_pfx_bannkreis_front": {
+    "file": "fx_pfx_bannkreis_front.png",
+    "frameWidth": 86,
+    "frameHeight": 69,
+    "frames": 14,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 45,
+      "y": 60
+    }
+  },
+  "fx_pfx_manastoss": {
+    "file": "fx_pfx_manastoss.png",
+    "frameWidth": 136,
+    "frameHeight": 99,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 90
+    }
+  },
+  "fx_pfx_manastoss_front": {
+    "file": "fx_pfx_manastoss_front.png",
+    "frameWidth": 136,
+    "frameHeight": 99,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 90
+    }
+  },
+  "fx_pfx_sog": {
+    "file": "fx_pfx_sog.png",
+    "frameWidth": 140,
+    "frameHeight": 119,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 110
+    }
+  },
+  "fx_pfx_sternenfall": {
+    "file": "fx_pfx_sternenfall.png",
+    "frameWidth": 140,
+    "frameHeight": 134,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 125
+    }
+  },
+  "fx_pfx_sternenfall_front": {
+    "file": "fx_pfx_sternenfall_front.png",
+    "frameWidth": 140,
+    "frameHeight": 134,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 125
+    }
+  },
+  "fx_pfx_zeitstopp": {
+    "file": "fx_pfx_zeitstopp.png",
+    "frameWidth": 120,
+    "frameHeight": 117,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 109
+    }
+  },
+  "fx_pfx_zeitstopp_front": {
+    "file": "fx_pfx_zeitstopp_front.png",
+    "frameWidth": 120,
+    "frameHeight": 117,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 109
+    }
+  },
+  "fx_pfx_rauch": {
+    "file": "fx_pfx_rauch.png",
+    "frameWidth": 120,
+    "frameHeight": 88,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 80
+    }
+  },
+  "fx_pfx_rauch_front": {
+    "file": "fx_pfx_rauch_front.png",
+    "frameWidth": 120,
+    "frameHeight": 88,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 80
+    }
+  },
+  "fx_pfx_schneestern": {
+    "file": "fx_pfx_schneestern.png",
+    "frameWidth": 83,
+    "frameHeight": 77,
+    "frames": 18,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 43,
+      "y": 68
+    }
+  },
+  "fx_pfx_eisbruch": {
+    "file": "fx_pfx_eisbruch.png",
+    "frameWidth": 128,
+    "frameHeight": 72,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 58,
+      "y": 64
+    }
+  },
+  "fx_pfx_eisbruch_front": {
+    "file": "fx_pfx_eisbruch_front.png",
+    "frameWidth": 128,
+    "frameHeight": 72,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 58,
+      "y": 64
+    }
+  },
+  "fx_pfx_eiszapfen": {
+    "file": "fx_pfx_eiszapfen.png",
+    "frameWidth": 112,
+    "frameHeight": 81,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 56,
+      "y": 72
+    }
+  },
+  "fx_pfx_eiszapfen_front": {
+    "file": "fx_pfx_eiszapfen_front.png",
+    "frameWidth": 112,
+    "frameHeight": 81,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 56,
+      "y": 72
+    }
+  },
+  "fx_pfx_eisspitzen": {
+    "file": "fx_pfx_eisspitzen.png",
+    "frameWidth": 116,
+    "frameHeight": 57,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 52,
+      "y": 48
+    }
+  },
+  "fx_pfx_eisspitzen_front": {
+    "file": "fx_pfx_eisspitzen_front.png",
+    "frameWidth": 116,
+    "frameHeight": 57,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 52,
+      "y": 48
+    }
+  },
+  "fx_pfx_eisblock": {
+    "file": "fx_pfx_eisblock.png",
+    "frameWidth": 124,
+    "frameHeight": 84,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 63,
+      "y": 75
+    }
+  },
+  "fx_pfx_eisblock_front": {
+    "file": "fx_pfx_eisblock_front.png",
+    "frameWidth": 124,
+    "frameHeight": 84,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 63,
+      "y": 75
+    }
+  },
+  "fx_pfx_kette": {
+    "file": "fx_pfx_kette.png",
+    "frameWidth": 150,
+    "frameHeight": 72,
+    "frames": 16,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 75,
+      "y": 69
+    }
+  },
+  "fx_pfx_zap": {
+    "file": "fx_pfx_zap.png",
+    "frameWidth": 102,
+    "frameHeight": 73,
+    "frames": 12,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 64
+    }
+  },
+  "fx_pfx_arkan": {
+    "file": "fx_pfx_arkan.png",
+    "frameWidth": 101,
+    "frameHeight": 72,
+    "frames": 12,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 63
+    }
+  },
+  "fx_pfx_ladung": {
+    "file": "fx_pfx_ladung.png",
+    "frameWidth": 120,
+    "frameHeight": 99,
+    "frames": 18,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 90
+    }
+  },
+  "fx_pfx_ladung_front": {
+    "file": "fx_pfx_ladung_front.png",
+    "frameWidth": 120,
+    "frameHeight": 99,
+    "frames": 18,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 90
+    }
+  },
+  "fx_pfx_gericht": {
+    "file": "fx_pfx_gericht.png",
+    "frameWidth": 140,
+    "frameHeight": 99,
+    "frames": 19,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 90
+    }
+  },
+  "fx_pfx_gericht_front": {
+    "file": "fx_pfx_gericht_front.png",
+    "frameWidth": 140,
+    "frameHeight": 99,
+    "frames": 19,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 90
+    }
+  },
+  "fx_pfx_dolchhagel": {
+    "file": "fx_pfx_dolchhagel.png",
+    "frameWidth": 104,
+    "frameHeight": 78,
+    "frames": 17,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 41,
+      "y": 70
+    }
+  },
+  "fx_pfx_schattenhieb": {
+    "file": "fx_pfx_schattenhieb.png",
+    "frameWidth": 105,
+    "frameHeight": 90,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 81
+    }
+  },
+  "fx_pfx_echo": {
+    "file": "fx_pfx_echo.png",
+    "frameWidth": 127,
+    "frameHeight": 98,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 72,
+      "y": 90
+    }
+  },
+  "fx_pfx_blutschnitt": {
+    "file": "fx_pfx_blutschnitt.png",
+    "frameWidth": 113,
+    "frameHeight": 97,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 54,
+      "y": 90
+    }
+  },
+  "fx_pfx_giftschnitt": {
+    "file": "fx_pfx_giftschnitt.png",
+    "frameWidth": 113,
+    "frameHeight": 94,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 54,
+      "y": 90
+    }
+  },
+  "fx_pfx_goldstich": {
+    "file": "fx_pfx_goldstich.png",
+    "frameWidth": 122,
+    "frameHeight": 59,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 52
+    }
+  },
+  "fx_pfx_doppelstich": {
+    "file": "fx_pfx_doppelstich.png",
+    "frameWidth": 121,
+    "frameHeight": 58,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 51
+    }
+  },
+  "fx_pfx_meuchelstoss": {
+    "file": "fx_pfx_meuchelstoss.png",
+    "frameWidth": 118,
+    "frameHeight": 59,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 46,
+      "y": 52
+    }
+  },
+  "fx_pfx_sprungtod": {
+    "file": "fx_pfx_sprungtod.png",
+    "frameWidth": 104,
+    "frameHeight": 90,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 35,
+      "y": 81
+    }
+  },
+  "fx_pfx_sense": {
+    "file": "fx_pfx_sense.png",
+    "frameWidth": 118,
+    "frameHeight": 62,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 71,
+      "y": 60
+    }
+  },
+  "fx_pfx_wucht": {
+    "file": "fx_pfx_wucht.png",
+    "frameWidth": 118,
+    "frameHeight": 87,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 38,
+      "y": 78
+    }
+  },
+  "fx_pfx_hammer": {
+    "file": "fx_pfx_hammer.png",
+    "frameWidth": 124,
+    "frameHeight": 139,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 130
+    }
+  },
+  "fx_pfx_hammer_front": {
+    "file": "fx_pfx_hammer_front.png",
+    "frameWidth": 124,
+    "frameHeight": 139,
+    "frames": 20,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 130
+    }
+  },
+  "fx_pfx_wirbel": {
+    "file": "fx_pfx_wirbel.png",
+    "frameWidth": 160,
+    "frameHeight": 83,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 80,
+      "y": 77
+    }
+  },
+  "fx_pfx_wirbel_front": {
+    "file": "fx_pfx_wirbel_front.png",
+    "frameWidth": 160,
+    "frameHeight": 83,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 80,
+      "y": 77
+    }
+  },
+  "fx_pfx_wirbel_rot": {
+    "file": "fx_pfx_wirbel_rot.png",
+    "frameWidth": 160,
+    "frameHeight": 85,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 80,
+      "y": 79
+    }
+  },
+  "fx_pfx_wirbel_rot_front": {
+    "file": "fx_pfx_wirbel_rot_front.png",
+    "frameWidth": 160,
+    "frameHeight": 85,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 80,
+      "y": 79
+    }
+  },
+  "fx_pfx_wirbel_violett": {
+    "file": "fx_pfx_wirbel_violett.png",
+    "frameWidth": 160,
+    "frameHeight": 83,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 80,
+      "y": 77
+    }
+  },
+  "fx_pfx_wirbel_violett_front": {
+    "file": "fx_pfx_wirbel_violett_front.png",
+    "frameWidth": 160,
+    "frameHeight": 83,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 80,
+      "y": 77
+    }
+  },
+  "fx_pfx_treffer": {
+    "file": "fx_pfx_treffer.png",
+    "frameWidth": 87,
+    "frameHeight": 72,
+    "frames": 13,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 23,
+      "y": 64
+    }
+  },
+  "fx_pfx_splitter": {
+    "file": "fx_pfx_splitter.png",
+    "frameWidth": 128,
+    "frameHeight": 93,
+    "frames": 18,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 84
+    }
+  },
+  "fx_pfx_stoss": {
+    "file": "fx_pfx_stoss.png",
+    "frameWidth": 95,
+    "frameHeight": 73,
+    "frames": 14,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 51,
+      "y": 64
+    }
+  },
+  "fx_pfx_parade": {
+    "file": "fx_pfx_parade.png",
+    "frameWidth": 137,
+    "frameHeight": 81,
+    "frames": 16,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 67,
+      "y": 73
+    }
+  },
+  "fx_pfx_schildblock": {
+    "file": "fx_pfx_schildblock.png",
+    "frameWidth": 73,
+    "frameHeight": 70,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 9,
+      "y": 77
+    }
+  },
+  "fx_pfx_wut": {
+    "file": "fx_pfx_wut.png",
+    "frameWidth": 72,
+    "frameHeight": 69,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 60
+    }
+  },
+  "fx_pfx_wut_front": {
+    "file": "fx_pfx_wut_front.png",
+    "frameWidth": 72,
+    "frameHeight": 69,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 36,
+      "y": 60
+    }
+  },
+  "fx_pfx_wind": {
+    "file": "fx_pfx_wind.png",
+    "frameWidth": 88,
+    "frameHeight": 80,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 80
+    }
+  },
+  "fx_pfx_wind_front": {
+    "file": "fx_pfx_wind_front.png",
+    "frameWidth": 88,
+    "frameHeight": 80,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 80
+    }
+  },
+  "fx_pfx_schild": {
+    "file": "fx_pfx_schild.png",
+    "frameWidth": 84,
+    "frameHeight": 81,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 81
+    }
+  },
+  "fx_pfx_schild_front": {
+    "file": "fx_pfx_schild_front.png",
+    "frameWidth": 84,
+    "frameHeight": 81,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 81
+    }
+  },
+  "fx_pfx_schild_gold": {
+    "file": "fx_pfx_schild_gold.png",
+    "frameWidth": 84,
+    "frameHeight": 81,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 81
+    }
+  },
+  "fx_pfx_schild_gold_front": {
+    "file": "fx_pfx_schild_gold_front.png",
+    "frameWidth": 84,
+    "frameHeight": 81,
+    "frames": 18,
+    "fps": 14,
+    "loop": false,
+    "anchor": {
+      "x": 42,
+      "y": 81
+    }
+  },
+  "fx_pfx_betaeubt": {
+    "file": "fx_pfx_betaeubt.png",
+    "frameWidth": 47,
+    "frameHeight": 32,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 23,
+      "y": 62
+    }
+  },
+  "fx_pfx_betaeubt_front": {
+    "file": "fx_pfx_betaeubt_front.png",
+    "frameWidth": 47,
+    "frameHeight": 32,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 23,
+      "y": 62
+    }
+  },
+  "fx_pfx_lichtsaeule": {
+    "file": "fx_pfx_lichtsaeule.png",
+    "frameWidth": 88,
+    "frameHeight": 208,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 200
+    }
+  },
+  "fx_pfx_lichtsaeule_front": {
+    "file": "fx_pfx_lichtsaeule_front.png",
+    "frameWidth": 88,
+    "frameHeight": 208,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 200
+    }
+  },
+  "fx_pfx_heilung": {
+    "file": "fx_pfx_heilung.png",
+    "frameWidth": 38,
+    "frameHeight": 77,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 19,
+      "y": 69
+    }
+  },
+  "fx_pfx_heilung_front": {
+    "file": "fx_pfx_heilung_front.png",
+    "frameWidth": 38,
+    "frameHeight": 77,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 19,
+      "y": 69
+    }
+  },
+  "fx_pfx_laeuterung": {
+    "file": "fx_pfx_laeuterung.png",
+    "frameWidth": 134,
+    "frameHeight": 89,
+    "frames": 23,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 67,
+      "y": 80
+    }
+  },
+  "fx_pfx_laeuterung_front": {
+    "file": "fx_pfx_laeuterung_front.png",
+    "frameWidth": 134,
+    "frameHeight": 89,
+    "frames": 23,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 67,
+      "y": 80
+    }
+  },
+  "fx_pfx_segen": {
+    "file": "fx_pfx_segen.png",
+    "frameWidth": 45,
+    "frameHeight": 108,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 22,
+      "y": 100
+    }
+  },
+  "fx_pfx_segen_front": {
+    "file": "fx_pfx_segen_front.png",
+    "frameWidth": 45,
+    "frameHeight": 108,
+    "frames": 26,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 22,
+      "y": 100
+    }
+  },
+  "fx_pfx_federn": {
+    "file": "fx_pfx_federn.png",
+    "frameWidth": 128,
+    "frameHeight": 90,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 81
+    }
+  },
+  "fx_pfx_smite": {
+    "file": "fx_pfx_smite.png",
+    "frameWidth": 140,
+    "frameHeight": 149,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 140
+    }
+  },
+  "fx_pfx_smite_front": {
+    "file": "fx_pfx_smite_front.png",
+    "frameWidth": 140,
+    "frameHeight": 149,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 140
+    }
+  },
+  "fx_pfx_engel": {
+    "file": "fx_pfx_engel.png",
+    "frameWidth": 140,
+    "frameHeight": 128,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 130
+    }
+  },
+  "fx_pfx_engel_front": {
+    "file": "fx_pfx_engel_front.png",
+    "frameWidth": 140,
+    "frameHeight": 128,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 130
+    }
+  },
+  "fx_pfx_phoenix": {
+    "file": "fx_pfx_phoenix.png",
+    "frameWidth": 140,
+    "frameHeight": 128,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 130
+    }
+  },
+  "fx_pfx_phoenix_front": {
+    "file": "fx_pfx_phoenix_front.png",
+    "frameWidth": 140,
+    "frameHeight": 128,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 70,
+      "y": 130
+    }
+  },
+  "fx_pfx_giftwolke": {
+    "file": "fx_pfx_giftwolke.png",
+    "frameWidth": 120,
+    "frameHeight": 48,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 41
+    }
+  },
+  "fx_pfx_giftwolke_front": {
+    "file": "fx_pfx_giftwolke_front.png",
+    "frameWidth": 120,
+    "frameHeight": 48,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 41
+    }
+  },
+  "fx_pfx_saeure": {
+    "file": "fx_pfx_saeure.png",
+    "frameWidth": 110,
+    "frameHeight": 55,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 54,
+      "y": 46
+    }
+  },
+  "fx_pfx_saeure_front": {
+    "file": "fx_pfx_saeure_front.png",
+    "frameWidth": 110,
+    "frameHeight": 55,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 54,
+      "y": 46
+    }
+  },
+  "fx_pfx_giftlache": {
+    "file": "fx_pfx_giftlache.png",
+    "frameWidth": 98,
+    "frameHeight": 49,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 49,
+      "y": 41
+    }
+  },
+  "fx_pfx_giftlache_front": {
+    "file": "fx_pfx_giftlache_front.png",
+    "frameWidth": 98,
+    "frameHeight": 49,
+    "frames": 28,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 49,
+      "y": 41
+    }
+  },
+  "fx_pfx_seuche": {
+    "file": "fx_pfx_seuche.png",
+    "frameWidth": 81,
+    "frameHeight": 70,
+    "frames": 19,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 37,
+      "y": 61
+    }
+  },
+  "fx_pfx_pestflammen": {
+    "file": "fx_pfx_pestflammen.png",
+    "frameWidth": 58,
+    "frameHeight": 78,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 29,
+      "y": 70
+    }
+  },
+  "fx_pfx_pestflammen_front": {
+    "file": "fx_pfx_pestflammen_front.png",
+    "frameWidth": 58,
+    "frameHeight": 78,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 29,
+      "y": 70
+    }
+  },
+  "fx_pfx_peststurm": {
+    "file": "fx_pfx_peststurm.png",
+    "frameWidth": 100,
+    "frameHeight": 103,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 96
+    }
+  },
+  "fx_pfx_peststurm_front": {
+    "file": "fx_pfx_peststurm_front.png",
+    "frameWidth": 100,
+    "frameHeight": 103,
+    "frames": 21,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 96
+    }
+  },
+  "fx_pfx_blutung": {
+    "file": "fx_pfx_blutung.png",
+    "frameWidth": 110,
+    "frameHeight": 57,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 54,
+      "y": 48
+    }
+  },
+  "fx_pfx_blutung_front": {
+    "file": "fx_pfx_blutung_front.png",
+    "frameWidth": 110,
+    "frameHeight": 57,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 54,
+      "y": 48
+    }
+  },
+  "fx_pfx_dornen": {
+    "file": "fx_pfx_dornen.png",
+    "frameWidth": 104,
+    "frameHeight": 57,
+    "frames": 23,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 48
+    }
+  },
+  "fx_pfx_dornen_front": {
+    "file": "fx_pfx_dornen_front.png",
+    "frameWidth": 104,
+    "frameHeight": 57,
+    "frames": 23,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 44,
+      "y": 48
+    }
+  },
+  "fx_pfx_wurzeln": {
+    "file": "fx_pfx_wurzeln.png",
+    "frameWidth": 90,
+    "frameHeight": 41,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 41,
+      "y": 33
+    }
+  },
+  "fx_pfx_wurzeln_front": {
+    "file": "fx_pfx_wurzeln_front.png",
+    "frameWidth": 90,
+    "frameHeight": 41,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 41,
+      "y": 33
+    }
+  },
+  "fx_pfx_bluete": {
+    "file": "fx_pfx_bluete.png",
+    "frameWidth": 93,
+    "frameHeight": 87,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 46,
+      "y": 80
+    }
+  },
+  "fx_pfx_bluete_front": {
+    "file": "fx_pfx_bluete_front.png",
+    "frameWidth": 93,
+    "frameHeight": 87,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 46,
+      "y": 80
+    }
+  },
+  "fx_pfx_fluch": {
+    "file": "fx_pfx_fluch.png",
+    "frameWidth": 93,
+    "frameHeight": 103,
+    "frames": 23,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 45,
+      "y": 100
+    }
+  },
+  "fx_pfx_fluch_front": {
+    "file": "fx_pfx_fluch_front.png",
+    "frameWidth": 93,
+    "frameHeight": 103,
+    "frames": 23,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 45,
+      "y": 100
+    }
+  },
+  "fx_pfx_mal": {
+    "file": "fx_pfx_mal.png",
+    "frameWidth": 100,
+    "frameHeight": 100,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 91
+    }
+  },
+  "fx_pfx_mal_front": {
+    "file": "fx_pfx_mal_front.png",
+    "frameWidth": 100,
+    "frameHeight": 100,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 91
+    }
+  },
+  "fx_pfx_schattenmal": {
+    "file": "fx_pfx_schattenmal.png",
+    "frameWidth": 100,
+    "frameHeight": 99,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 90
+    }
+  },
+  "fx_pfx_schattenmal_front": {
+    "file": "fx_pfx_schattenmal_front.png",
+    "frameWidth": 100,
+    "frameHeight": 99,
+    "frames": 22,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 90
+    }
+  },
+  "fx_pfx_griff": {
+    "file": "fx_pfx_griff.png",
+    "frameWidth": 112,
+    "frameHeight": 77,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 56,
+      "y": 68
+    }
+  },
+  "fx_pfx_griff_front": {
+    "file": "fx_pfx_griff_front.png",
+    "frameWidth": 112,
+    "frameHeight": 77,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 56,
+      "y": 68
+    }
+  },
+  "fx_pfx_ranken": {
+    "file": "fx_pfx_ranken.png",
+    "frameWidth": 120,
+    "frameHeight": 77,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 68
+    }
+  },
+  "fx_pfx_ranken_front": {
+    "file": "fx_pfx_ranken_front.png",
+    "frameWidth": 120,
+    "frameHeight": 77,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 60,
+      "y": 68
+    }
+  },
+  "fx_pfx_lebensraub": {
+    "file": "fx_pfx_lebensraub.png",
+    "frameWidth": 101,
+    "frameHeight": 50,
+    "frames": 18,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 21,
+      "y": 58
+    }
+  },
+  "fx_pfx_seelen": {
+    "file": "fx_pfx_seelen.png",
+    "frameWidth": 64,
+    "frameHeight": 110,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 32,
+      "y": 110
+    }
+  },
+  "fx_pfx_seelen_front": {
+    "file": "fx_pfx_seelen_front.png",
+    "frameWidth": 64,
+    "frameHeight": 110,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 32,
+      "y": 110
+    }
+  },
+  "fx_pfx_beschwoerung": {
+    "file": "fx_pfx_beschwoerung.png",
+    "frameWidth": 100,
+    "frameHeight": 89,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 80
+    }
+  },
+  "fx_pfx_beschwoerung_front": {
+    "file": "fx_pfx_beschwoerung_front.png",
+    "frameWidth": 100,
+    "frameHeight": 89,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 50,
+      "y": 80
+    }
+  },
+  "fx_pfx_blinzeln": {
+    "file": "fx_pfx_blinzeln.png",
+    "frameWidth": 108,
+    "frameHeight": 83,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 79
+    }
+  },
+  "fx_pfx_blinzeln_front": {
+    "file": "fx_pfx_blinzeln_front.png",
+    "frameWidth": 108,
+    "frameHeight": 83,
+    "frames": 15,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 48,
+      "y": 79
+    }
+  },
+  "fx_pfx_muenzen": {
+    "file": "fx_pfx_muenzen.png",
+    "frameWidth": 123,
+    "frameHeight": 69,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 60
+    }
+  },
+  "fx_pfx_muenzen_front": {
+    "file": "fx_pfx_muenzen_front.png",
+    "frameWidth": 123,
+    "frameHeight": 69,
+    "frames": 24,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 62,
+      "y": 60
+    }
+  },
+  "fx_pfx_falke": {
+    "file": "fx_pfx_falke.png",
+    "frameWidth": 178,
+    "frameHeight": 118,
+    "frames": 20,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 88,
+      "y": 110
+    }
+  },
+  "fx_pfx_pfeilregen": {
+    "file": "fx_pfx_pfeilregen.png",
+    "frameWidth": 107,
+    "frameHeight": 135,
+    "frames": 27,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 64,
+      "y": 130
+    }
+  },
+  "fx_pfx_salve": {
+    "file": "fx_pfx_salve.png",
+    "frameWidth": 102,
+    "frameHeight": 58,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 12,
+      "y": 59
+    }
+  },
+  "fx_pfx_wurfmesser": {
+    "file": "fx_pfx_wurfmesser.png",
+    "frameWidth": 48,
+    "frameHeight": 10,
+    "frames": 8,
+    "fps": 20,
+    "loop": true,
+    "anchor": {
+      "x": 40,
+      "y": 15
+    }
+  },
+  "fx_pfx_shuriken": {
+    "file": "fx_pfx_shuriken.png",
+    "frameWidth": 49,
+    "frameHeight": 18,
+    "frames": 8,
+    "fps": 20,
+    "loop": true,
+    "anchor": {
+      "x": 40,
+      "y": 19
+    }
+  },
+  "fx_pfx_gegengift": {
+    "file": "fx_pfx_gegengift.png",
+    "frameWidth": 36,
+    "frameHeight": 77,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 18,
+      "y": 69
+    }
+  },
+  "fx_pfx_gegengift_front": {
+    "file": "fx_pfx_gegengift_front.png",
+    "frameWidth": 36,
+    "frameHeight": 77,
+    "frames": 25,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 18,
+      "y": 69
+    }
+  },
+  "fx_pfx_seelenraub": {
+    "file": "fx_pfx_seelenraub.png",
+    "frameWidth": 101,
+    "frameHeight": 50,
+    "frames": 18,
+    "fps": 20,
+    "loop": false,
+    "anchor": {
+      "x": 21,
+      "y": 58
+    }
+  },
+  "fx_pfx_schuss": {
+    "file": "fx_pfx_schuss.png",
+    "frameWidth": 102,
+    "frameHeight": 60,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 12,
+      "y": 60
+    }
+  },
+  "fx_pfx_manaschuss": {
+    "file": "fx_pfx_manaschuss.png",
+    "frameWidth": 102,
+    "frameHeight": 60,
+    "frames": 14,
+    "fps": 24,
+    "loop": false,
+    "anchor": {
+      "x": 12,
+      "y": 60
     }
   }
 }
