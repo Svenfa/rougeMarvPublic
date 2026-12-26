@@ -2,6 +2,17 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.59 – 26.12.2026
+
+### Verbessert
+
+- Im Schloss bleibt es auch nachts hell, dafür werden die Fenster dunkel und ihr buntes Licht auf dem Boden verblasst.
+- In Krypta und Zwergenmine bleibt das Licht den ganzen Run über gleich hell.
+
+### Behoben
+
+- Die Säulen im Schloss reichen jetzt bis über den Bildrand.
+
 ## 0.21.58 – 26.12.2026
 
 ### Verbessert
