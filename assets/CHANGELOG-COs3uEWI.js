@@ -2,6 +2,20 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.61 – 26.12.2026
+
+### Neu
+
+- Jede Härtestufe hebt das Item-Level der Beute.
+
+### Verbessert
+
+- Jedes Gebiet hat jetzt eigene Beute, je weiter du kommst, desto höher Item-Level und Seltenheit.
+- Neu gefundene legendäre Items haben immer sehr gute Werte.
+- Legendäres findest du nur noch in der Zwergenmine, spätestens beim fünften Sieg dort.
+- Zusammenführen geht jetzt beim Schmied gegen Kronen, mit drei Items gleicher Art bis Episch.
+- Der Ritter hat es mit etwas schwächeren Gegnern zu tun.
+
 ## 0.21.60 – 26.12.2026
 
 ### Verbessert
