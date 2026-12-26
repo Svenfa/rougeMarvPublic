@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.63 – 26.12.2026
+
+### Behoben
+
+- Gift- und Wundenskills zeigen im Level-up jetzt „Gift/s“ oder „Schaden/s“ statt „Brand/s“.
+
 ## 0.21.62 – 26.12.2026
 
 ### Verbessert
