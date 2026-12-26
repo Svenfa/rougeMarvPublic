@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.58 – 26.12.2026
+
+### Verbessert
+
+- Im Sumpf leuchten nachts jetzt Glühwürmchen wie im Wald, und Weg und Gegner sind besser zu erkennen.
+
 ## 0.21.57 – 26.12.2026
 
 ### Verbessert
